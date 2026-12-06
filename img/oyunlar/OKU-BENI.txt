@@ -1,0 +1,28 @@
+Oyun görsellerini bu klasöre koyun. Dosya adı aşağıdaki gibi olmalı (.jpg veya .png).
+Görsel yoksa şablonun örnek görseli otomatik gösterilir.
+
+The Last of Us Part I  ->  the-last-of-us-part-i.jpg
+Elden Ring  ->  elden-ring.jpg
+Baldur's Gate 3  ->  baldurs-gate-3.jpg
+God of War Ragnarök  ->  god-of-war-ragnarok.jpg
+Red Dead Redemption 2  ->  red-dead-redemption-2.jpg
+Cyberpunk 2077  ->  cyberpunk-2077.jpg
+The Witcher 3: Wild Hunt  ->  the-witcher-3-wild-hunt.jpg
+Hades  ->  hades.jpg
+Civilization VI  ->  civilization-vi.jpg
+Age of Empires IV  ->  age-of-empires-iv.jpg
+Total War: Warhammer III  ->  total-war-warhammer-iii.jpg
+XCOM 2  ->  xcom-2.jpg
+Halo Infinite  ->  halo-infinite.jpg
+Forza Horizon 5  ->  forza-horizon-5.jpg
+Hollow Knight  ->  hollow-knight.jpg
+Persona 5 Royal  ->  persona-5-royal.jpg
+Final Fantasy VII Remake  ->  final-fantasy-vii-remake.jpg
+Sekiro: Shadows Die Twice  ->  sekiro-shadows-die-twice.jpg
+Starfield  ->  starfield.jpg
+Marvel's Spider-Man 2  ->  marvels-spider-man-2.jpg
+Disco Elysium  ->  disco-elysium.jpg
+Anno 1800  ->  anno-1800.jpg
+Mass Effect Legendary Edition  ->  mass-effect-legendary-edition.jpg
+Resident Evil 4  ->  resident-evil-4.jpg
+Hogwarts Legacy  ->  hogwarts-legacy.jpg

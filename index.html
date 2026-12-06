@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+	<title>Ana Sayfa – PuanOyun</title>
+	<meta charset="UTF-8">
+	<meta name="description" content="PuanOyun: oyun inceleme, puanlama ve platform fiyat karşılaştırma sitesi">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link href="img/favicon.ico" rel="shortcut icon"/>
+	<link href="https://fonts.googleapis.com/css?family=Roboto:400,400i,500,500i,700,700i,900,900i&subset=latin-ext" rel="stylesheet">
+	<link rel="stylesheet" href="css/bootstrap.min.css"/>
+	<link rel="stylesheet" href="css/font-awesome.min.css"/>
+	<link rel="stylesheet" href="css/slicknav.min.css"/>
+	<link rel="stylesheet" href="css/owl.carousel.min.css"/>
+	<link rel="stylesheet" href="css/magnific-popup.css"/>
+	<link rel="stylesheet" href="css/animate.css"/>
+	<link rel="stylesheet" href="css/style.css"/>
+	<link rel="stylesheet" href="css/puanoyun.css"/>
+</head>
+<body data-page="home">
+	<a class="skip-link" href="#main">İçeriğe geç</a>
+	<div id="preloder"><div class="loader"></div></div>
+
+	<!-- Header section -->
+	<header class="header-section">
+		<div class="header-warp">
+			<div class="header-social d-flex justify-content-end">
+				<p>Bizi takip edin:</p>
+				<a href="#" aria-label="Instagram"><i class="fa fa-instagram"></i></a>
+				<a href="#" aria-label="Facebook"><i class="fa fa-facebook"></i></a>
+				<a href="#" aria-label="Twitter"><i class="fa fa-twitter"></i></a>
+				<a href="#" aria-label="YouTube"><i class="fa fa-youtube-play"></i></a>
+			</div>
+			<div class="header-bar-warp d-flex">
+				<a href="index.html" class="site-logo" aria-label="PuanOyun ana sayfa"><span class="logo-text">PUAN<b>OYUN</b></span></a>
+				<nav class="top-nav-area w-100" aria-label="Ana menü">
+					<ul class="main-menu primary-menu">
+						<li class="no-sub"><a href="index.html">Ana Sayfa</a></li>
+						<li><a href="games.html">Ürünlerimiz</a>
+							<ul class="sub-menu">
+								<li><a href="games.html">Tüm Oyunlar</a></li>
+								<li><a href="games.html?tur=aksiyon">Aksiyon</a></li>
+								<li><a href="games.html?tur=rpg">RPG</a></li>
+								<li><a href="games.html?tur=strateji">Strateji</a></li>
+							</ul>
+						</li>
+						<li><a href="birim-inceleme.html">Birimlerimiz</a>
+							<ul class="sub-menu">
+								<li><a href="birim-inceleme.html">İnceleme Ekibi</a></li>
+								<li><a href="birim-haber.html">Haber Masası</a></li>
+								<li><a href="birim-topluluk.html">Topluluk</a></li>
+							</ul>
+						</li>
+						<li class="no-sub"><a href="duyurular.html">Duyurular</a></li>
+						<li class="no-sub"><a href="hakkimizda.html">Hakkımızda</a></li>
+						<li class="no-sub"><a href="misyon-vizyon.html">Misyon-Vizyon</a></li>
+						<li class="no-sub"><a href="rakamlarla.html">Rakamlarla</a></li>
+						<li class="no-sub"><a href="contact.html">İletişim</a></li>
+					</ul>
+				</nav>
+			</div>
+		</div>
+	</header>
+	<!-- Header section end -->
+	<main id="main" tabindex="-1">
+
+	<section class="hero-section overflow-hidden"><div class="hero-slider owl-carousel" id="heroSlider"></div></section>
+	<section class="intro-section"><div class="container"><div class="row" id="introBoxes"></div></div></section>
+	<section class="blog-section spad">
+		<div class="container"><div class="row">
+			<div class="col-xl-9 col-lg-8 col-md-7">
+				<div class="section-title text-white"><h2>Duyurular ve Fırsatlar</h2></div>
+				<div id="annList"></div>
+				<p class="text-center mt-4"><a href="duyurular.html" class="site-btn">Daha Fazla <img src="img/icons/double-arrow.png" alt=""/></a></p>
+			</div>
+			<div class="col-xl-3 col-lg-4 col-md-5 sidebar"><div id="stickySidebar">
+				<div class="widget-item"><h4 class="widget-title">En Yüksek Puanlılar</h4><div class="trending-widget" id="topList"></div></div>
+				<div class="widget-item"><div class="categories-widget"><h4 class="widget-title">Türler</h4><ul>
+					<li><a href="games.html?tur=aksiyon">Aksiyon</a></li><li><a href="games.html?tur=rpg">RPG</a></li><li><a href="games.html?tur=strateji">Strateji</a></li><li><a href="games.html">Tüm oyunlar</a></li></ul></div></div>
+			</div></div>
+		</div></div>
+	</section>
+	<section class="featured-section">
+		<div class="featured-bg set-bg" data-setbg="img/featured-bg.jpg"></div>
+		<div class="featured-box"><div class="text-box" id="featText"></div></div>
+	</section>
+
+	<section class="newsletter-section">
+		<div class="container">
+			<h2>Bültenimize abone olun</h2>
+			<form class="newsletter-form" id="nl">
+				<label for="nlMail" class="sr-only">E-posta adresiniz</label>
+				<input type="email" id="nlMail" placeholder="E-POSTA ADRESİNİZ" required>
+				<button class="site-btn">abone ol <img src="img/icons/double-arrow.png" alt=""/></button>
+			</form>
+			<p class="po-msg text-center" id="nlMsg" role="status"></p>
+		</div>
+	</section>
+
+	</main>
+	<!-- Footer section -->
+	<footer class="footer-section">
+		<div class="container">
+			<div class="footer-left-pic"><img src="img/footer-left-pic.png" alt=""></div>
+			<div class="footer-right-pic"><img src="img/footer-right-pic.png" alt=""></div>
+			<a href="index.html" class="footer-logo" aria-label="PuanOyun ana sayfa"><span class="logo-text">PUAN<b>OYUN</b></span></a>
+			<p class="footer-info">Oyunları oynayıp puanlayan, platform fiyatlarını karşılaştıran bağımsız inceleme sitesi.</p>
+			<p class="footer-info"><span id="ftAddr">Kocaeli Teknopark, Gebze / Kocaeli</span></p>
+			<p class="footer-info">Tel: <a id="ftTel" href="tel:+902620000000">0262 000 00 00</a> · E-posta: <a id="ftMail" href="mailto:destek@puanoyun.example">destek@puanoyun.example</a></p>
+			<ul class="main-menu footer-menu">
+				<li><a href="index.html">Ana Sayfa</a></li>
+				<li><a href="games.html">Oyunlar</a></li>
+				<li><a href="duyurular.html">Duyurular</a></li>
+				<li><a href="hakkimizda.html">Hakkımızda</a></li>
+				<li><a href="rakamlarla.html">Rakamlarla</a></li>
+				<li><a href="contact.html">İletişim</a></li>
+				<li><a href="admin.html">Yönetim</a></li>
+			</ul>
+			<div class="footer-social d-flex justify-content-center">
+				<a href="#" aria-label="Instagram"><i class="fa fa-instagram"></i></a>
+				<a href="#" aria-label="Facebook"><i class="fa fa-facebook"></i></a>
+				<a href="#" aria-label="Twitter"><i class="fa fa-twitter"></i></a>
+				<a href="#" aria-label="YouTube"><i class="fa fa-youtube-play"></i></a>
+			</div>
+			<div class="copyright">© 2026 PuanOyun · Web tasarımcısı: İrfan Uygun (241307099) · TBL303 Web Tasarımı Projesi</div>
+			<div class="footer-credit">Şablon: Game News, <a href="https://colorlib.com">Colorlib</a> (<a href="https://bootstrap4.cc">bootstrap4.cc</a>), CC BY 3.0</div>
+		</div>
+	</footer>
+	<div class="modal fade" id="annModal" tabindex="-1" role="dialog" aria-labelledby="annTitle" aria-hidden="true">
+		<div class="modal-dialog modal-lg modal-dialog-centered" role="document"><div class="modal-content">
+			<div class="modal-header"><h5 class="modal-title" id="annTitle"></h5><button type="button" class="close" data-dismiss="modal" aria-label="Kapat"><span aria-hidden="true">&times;</span></button></div>
+			<div class="modal-body" id="annBody"></div>
+			<div class="modal-footer"><button type="button" class="btn btn-light" data-dismiss="modal">Kapat</button></div>
+		</div></div>
+	</div>
+	<script src="js/jquery-3.2.1.min.js"></script>
+	<script src="js/bootstrap.min.js"></script>
+	<script src="js/jquery.slicknav.min.js"></script>
+	<script src="js/owl.carousel.min.js"></script>
+	<script src="js/jquery.sticky-sidebar.min.js"></script>
+	<script src="js/jquery.magnific-popup.min.js"></script>
+	<script src="js/games.js"></script>
+	<script src="js/site.js"></script>
+	
+	<script src="js/main.js"></script>
+</body>
+</html>
